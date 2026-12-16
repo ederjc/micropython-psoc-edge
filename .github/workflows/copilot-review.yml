@@ -41,7 +41,7 @@ jobs:
       name: copilot-review
       deployment: false
     steps:
-      - uses: ederjc/gh-action-review@33b91c573c201827669bdf62f985eafd5ec686cb
+      - uses: ederjc/gh-action-review@3b24e325af607bcd4bb7f7ed53d6430268335e74
         with:
           copilot_token: ${{ secrets.COPILOT_GITHUB_TOKEN }}
           review_token: ${{ secrets.REVIEW_TOKEN }}
