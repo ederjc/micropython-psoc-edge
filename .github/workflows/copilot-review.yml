@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   review:
-    uses: ederjc/gh-action-review/.github/workflows/review.yml@4172e8539ea22ceb22af216b97f11b999f7a0b59
+    uses: ederjc/gh-action-review/.github/workflows/review.yml@027bc146304167c40c36f87dd0209e45e49b0ec1
     with:
       reviewer_repository: ederjc/gh-action-review
-      reviewer_revision: 4172e8539ea22ceb22af216b97f11b999f7a0b59
+      reviewer_revision: 027bc146304167c40c36f87dd0209e45e49b0ec1
