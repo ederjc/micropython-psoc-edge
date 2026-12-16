@@ -1,0 +1,13 @@
+name: zz reusable
+on: workflow_call
+jobs:
+  inner:
+    runs-on: ubuntu-latest
+    environment:
+      name: copilot-review
+      deployment: false
+    steps:
+      - env:
+          S: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+          T: ${{ secrets.REVIEW_TOKEN }}
+        run: 'echo "reusable lengths: ${#S} ${#T}"'
