@@ -1,0 +1,25 @@
+name: Copilot PR review
+
+on:
+  pull_request_target:
+    types: [opened, ready_for_review, review_requested]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: PR number (only for the GitHub Actions bot fallback)
+        required: true
+        type: string
+
+permissions:
+  checks: read
+  contents: read
+  issues: read
+  pull-requests: read # Use write only for the github-actions[bot] fallback.
+  statuses: read
+
+jobs:
+  review:
+    uses: ederjc/gh-action-review/.github/workflows/review.yml@027bc146304167c40c36f87dd0209e45e49b0ec1
+    with:
+      reviewer_repository: ederjc/gh-action-review
+      reviewer_revision: 027bc146304167c40c36f87dd0209e45e49b0ec1
