@@ -41,7 +41,7 @@ jobs:
       name: copilot-review
       deployment: false
     steps:
-      - uses: ederjc/gh-action-review@4aa715aaff242be5e82db70a1719394f3b967788
+      - uses: ederjc/gh-action-review@516a3ca0b51bd07907b696e44db09db6f63f215f
         env:
           REVIEW_MODEL: ${{ vars.REVIEW_MODEL }}
         with:
